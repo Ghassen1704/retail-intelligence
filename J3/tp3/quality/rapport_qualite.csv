@@ -22,4 +22,4 @@ jointures,Intégrité,store_sales -> item,"Lignes avant = après, 0 non rapproch
 jointures,Intégrité,store_sales -> store,"Lignes avant = après, 0 non rapprochée","667579 → 667579, 0 non rapprochée(s)",OK
 gold,Cohérence,Réconciliation du CA,CA Gold = CA Silver,écart 0.00,OK
 gold,Cohérence,Comparaison avec le Jour 1,CA Silver = KPI-01 du Jour 1 (si 0 rejet),écart 0.00,OK
-gold,Fraîcheur,Date du traitement,Tracée dans chaque jeu (_date_traitement),2026-11-18 15:02:17,OK
+gold,Fraîcheur,Date du traitement,Tracée dans chaque jeu (_date_traitement),2026-11-22 19:53:34,OK
