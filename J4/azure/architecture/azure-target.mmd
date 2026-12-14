@@ -1,0 +1,16 @@
+flowchart LR
+  A["Sources TPCx-BB"] --> B["ADF<br/>ingestion / orchestration<br/>(proposé)"]
+  X["Données complémentaires<br/>(si présentes, séparées)"] --> B
+  B --> C["ADLS Gen2<br/>compte de stockage + HNS"]
+  C --> D["Bronze"]
+  C --> E["Silver"]
+  C --> F["Gold"]
+  D --> G["Synapse Spark Pool<br/>(proposé)"]
+  E --> G
+  G --> E
+  G --> F
+  F --> H["Synapse SQL / exploration"]
+  H --> I["Analyses métier<br/>KPI / visualisations"]
+  S["Microsoft Entra ID<br/>RBAC + ACL + secrets<br/>journalisation"] -. "sécurité transverse" .-> C
+  S -.-> B
+  S -.-> G

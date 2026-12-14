@@ -1,0 +1,30 @@
+# ==== Données (jamais sur GitHub) ====
+data/
+data_refresh/
+
+# ==== Environnements et fichiers temporaires ====
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ==== Travail temporaire ====
+work/
+raw/
+evidence/*.log
+evidence/session_*.txt
+
+# ==== Système ====
+.DS_Store
+Thumbs.db
+
+# ==== Archives lourdes ====
+*.zip
+hadoop-3.3.6*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+spark-warehouse/

@@ -1,0 +1,11 @@
+flowchart LR
+  A["Sources TPCx-BB"] --> B["Ingestion / scripts J3"]
+  B --> C["Bronze / Raw (si présent dans J3)"]
+  C --> D["Silver Parquet<br/>J3/resultats/silver"]
+  D --> E["PySpark / Spark SQL<br/>contrôles + transformations"]
+  E --> F["Gold Parquet<br/>J3/resultats/gold"]
+  F --> G["Notebook J4<br/>KPI + statistiques"]
+  G --> H["Graphiques PNG<br/>et exports CSV"]
+  F -. "catalogue futur" .-> I["Nessie / Hive Metastore<br/>(étudié, non installé)"]
+  D -. "table lakehouse future" .-> J["Apache Iceberg<br/>(étudié, non installé)"]
+  K["MinIO / Trino / Airflow<br/>(options, non déployées)"] -.-> F
