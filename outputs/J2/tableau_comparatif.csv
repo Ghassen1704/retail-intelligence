@@ -1,0 +1,8 @@
+modèle,accuracy_train,f1_train,accuracy_val,precision_val,recall_val,f1_val,roc_auc_val,temps_s
+Gaussian Naive Bayes,0.463,0.355,0.43,0.208,0.961,0.342,0.826,0.097
+Arbre (profondeur 5),0.857,0.658,0.843,0.495,0.864,0.629,0.916,0.186
+Régression logistique,0.868,0.658,0.864,0.537,0.853,0.659,0.923,0.225
+Gradient Boosting,0.923,0.726,0.898,0.698,0.601,0.646,0.931,4.096
+KNN (k=15),0.907,0.661,0.891,0.687,0.535,0.602,0.911,0.088
+Random Forest,1.0,1.0,0.893,0.725,0.499,0.591,0.927,1.475
+Référence naïve,0.845,0.0,0.845,0.0,0.0,0.0,0.5,0.001

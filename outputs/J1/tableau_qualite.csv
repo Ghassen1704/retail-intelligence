@@ -1,0 +1,7 @@
+contrôle,résultat,décision,justification
+Valeurs manquantes,0,Aucune imputation nécessaire,Aucune valeur manquante n’est présente dans les données brutes.
+Doublons exacts,125 lignes,Conserver les doublons,Le dictionnaire les décrit comme sessions potentielles identiques ; aucune clé d’identifiant ni preuve qu’il s’agisse d’erreurs.
+Taux Bounce/Exit/SpecialDay,Toutes les valeurs restent dans les bornes attendues,Conserver,"Les taux doivent être dans [0,1] et aucune valeur hors bornes n’a été trouvée."
+Durées,Aucune durée négative,Conserver,Les durées négatives seraient impossibles pour une session.
+Mois,Jan et Apr absents,Conserver les mois observés,L’absence doit être prise en compte sans inventer d’observations.
+Browser et TrafficType,Plusieurs modalités rares,One-hot avec fréquences minimales,Regrouper les catégories rares évite des colonnes fragiles et min_frequency=20 limite cette dispersion.
