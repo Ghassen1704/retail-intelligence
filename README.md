@@ -1,6 +1,4 @@
 #Retail Intelligence Platform
-### UC-01 & UC-02 — IPSSI Mastère Dev, Data & IA (5e année)
-
 **Auteur** : Ghassen
 **Source de données** : TPCx-BB (jeu synthétique, format TPC-DS)
 
